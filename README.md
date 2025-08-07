@@ -1,4 +1,4 @@
-# ConversAI-Intelligent-File-Processing-Summarization-API
+# Intelligent File Parser API (FastAPI)
 This repository contains a FastAPI-based solution that allows users to upload PDF, audio, and video files, and then process these files for summarization or question-answering. This system leverages Google Generative AI for conversational processing and summarization tasks, enabling seamless interactions with multimedia content.
 
 ## Features
